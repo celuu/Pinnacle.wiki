@@ -26,11 +26,13 @@
 + Using Google Maps API to locate the 5 SF locations on a map
 + Also shows club hours
 
+### 8. Production README (1/13/2023, 0.5 days)
+
 ### Bonus
-## User Profile
+### User Profile
 + Shows the number of check-ins they had
 + Shows the classes that they attended 
 
 
-### 8. Production README (1/13/2023, 0.5 days)
+
 
