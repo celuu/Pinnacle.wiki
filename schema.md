@@ -1,5 +1,6 @@
 ### Users
 
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | bigint    | not null, primary key     |
@@ -10,6 +11,19 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-+ index on username, unqiue: true
++ index on username, unique: true
 + index on email, unique: true
 + index on session_token, unique: true
+
+
+### Classes
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | bigint    | not null, primary key |
+| date          | datetime  | not null              |
+| time          | datetime  | not null              |
+| instructor_id | string    | not null              |
+| category      | string    | not null              |
+
+
