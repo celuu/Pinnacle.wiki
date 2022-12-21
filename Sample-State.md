@@ -1,5 +1,5 @@
 ```{
-  users: {
+  entities: {
     classes: {
       1: {
         id: 1,
