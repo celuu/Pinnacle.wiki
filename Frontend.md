@@ -12,6 +12,5 @@
 * `/reviews/:review_id/edit`
     * `ReviewForm`
 * `/classes/:class_id`
-    * `ChannelIndex`
-    * `MessageIndex`
+    * `ClassIndex`
 
