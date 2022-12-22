@@ -6,15 +6,12 @@
 * `/signup`
     * `UserForm`
 * `/home`
-    * `ServerIndex`
-* `/servers/new`
-    * `ServerForm`
-* `/servers/:server_id/edit`
-    * `ServerForm`
-* `/servers/:server_name`
+    * `Splash page`
+* `/reviews/new`
+    * `ReviewForm`
+* `/reviews/:review_id/edit`
+    * `ReviewForm`
+* `/classes/:class_id`
     * `ChannelIndex`
     * `MessageIndex`
-* `/channels/new`
-    * `ChannelForm`
-* `/channels/:channel_id/edit`
-    * `ChannelForm`
+
