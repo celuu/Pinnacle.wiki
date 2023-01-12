@@ -7,5 +7,5 @@ Welcome to the Pinnacle wiki!
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [Frontend Routes](frontend-routes)
++ [Backend Routes](backend-routes)
