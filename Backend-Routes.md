@@ -4,7 +4,6 @@
 * **`DELETE /api/session`** - sign out
 
 ### user
-* **`GET /api/users`** - user information
 * **`POST /api/users`** - sign up
 
 ### reviews
@@ -14,6 +13,21 @@
 * **`PATCH /api/reviews/:review_id`** - edit review information
 * **`DELETE /api/reviews/:review_id`** - delete review
 
-### classes
-* **`GET /api/classes`** - anyone can access classes
-* **`GET /api/classes/:classes_id`** - get show page of the ID
+### groups
+* **`GET /api/groups`** - anyone can access classes
+* **`GET /api/groups/:groups_id`** - get show page of the ID
+* **`POST /api/groups/:groups_id`** - add class 
+* **`PATCH /api/groups/:groups_id`** - update class
+* **`DELETE /api/groups/:groups_id`** - delete class 
+
+### reservations
+* **`GET /api/reservations`** - create reservation only if logged in
+* **`GET /api/reservations`** - get reservation
+* **`POST /api/reservations`** - add reservation 
+* **`DELETE /api/reservations`** - delete reservation 
+
+### clubs
+* **`GET /api/clubs`** - grabs all the club locations in SF
+
+
+
