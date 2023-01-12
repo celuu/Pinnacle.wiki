@@ -4,7 +4,7 @@ Welcome to the Pinnacle wiki!
 
 [Pinnacle Live Link](https://pinnacle-nd0f.onrender.com/)
 
-+ [MVP List](mvp-list)
++ [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
